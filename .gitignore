@@ -1,0 +1,8 @@
+.env
+.DS_Store
+workspace/build/
+workspace/install/
+workspace/log/
+*.pyc
+__pycache__/
+
